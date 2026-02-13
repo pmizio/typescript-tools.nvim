@@ -90,7 +90,7 @@ In summary, the architecture of this plugin can be visualized as shown in the di
 ```lua
 {
   "pmizio/typescript-tools.nvim",
-  dependencies = { "nvim-lua/plenary.nvim", "neovim/nvim-lspconfig" },
+  dependencies = { "nvim-lua/plenary.nvim" },
   opts = {},
 }
 ```
